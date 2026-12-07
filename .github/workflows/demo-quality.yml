@@ -93,7 +93,7 @@ jobs:
           # job made CodeQL flag every later step as cache poisoning (alerts 3 to 5).
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           # No package cache: this workflow runs on deployment events, and a cache
@@ -140,7 +140,7 @@ jobs:
           # job made CodeQL flag every later step as cache poisoning (alerts 3 to 5).
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           # No package cache: this workflow runs on deployment events, and a cache
